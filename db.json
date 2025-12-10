@@ -1,0 +1,48 @@
+{
+  "destinations": [
+    {
+      "id": "1",
+      "name": "Munnar Hills",
+      "city": "Kerala",
+      "category": "Hill Station",
+      "image": "/src/assets/munnar.jpg",
+      "rating": 4.8,
+      "priceRange": "₹8,000 - ₹12,000",
+      "description": "Tea gardens and misty mornings with breathtaking views.",
+      "bestTime": "October to March"
+    },
+    {
+      "id": "2",
+      "name": "Goa Beaches",
+      "city": "Goa",
+      "category": "Beach",
+      "image": "/src/assets/goa.jpg",
+      "rating": 4.6,
+      "priceRange": "₹5,000 - ₹15,000",
+      "description": "Sun, sand, and sea with vibrant nightlife.",
+      "bestTime": "November to February"
+    },
+    {
+      "id": "3",
+      "name": "Jaipur Heritage",
+      "city": "Rajasthan",
+      "category": "Heritage",
+      "image": "/src/assets/jaipur.jpg",
+      "rating": 4.7,
+      "priceRange": "₹6,000 - ₹10,000",
+      "description": "Pink city with majestic forts and palaces.",
+      "bestTime": "October to March"
+    },
+    {
+      "id": "4",
+      "name": "Jim Corbett National Park",
+      "city": "Uttarakhand",
+      "category": "Wildlife",
+      "image": "/src/assets/corbett.jpg",
+      "rating": 4.5,
+      "priceRange": "₹10,000 - ₹18,000",
+      "description": "Tiger reserve with diverse wildlife and natural beauty.",
+      "bestTime": "November to June"
+    }
+  ]
+}
